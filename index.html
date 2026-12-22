@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <title>Império Capital Construtora Ltda · Grama, jardins e irrigação em Brasília</title>
+  <meta name="description" content="Plantio de grama, jardins, irrigação e manutenção para casas, condomínios e empresas em Brasília e região. Peça seu orçamento pelo WhatsApp.">
+  <meta property="og:title" content="Império Capital Construtora Ltda">
+  <meta property="og:description" content="Plantio de grama, jardins, irrigação e manutenção em Brasília e região.">
+  <meta property="og:image" content="https://kayoneshelton-cmd.github.io/imperio-capital/assets/frames/poster.jpg">
+  <meta name="theme-color" content="#06190f">
+  <link rel="icon" type="image/png" href="assets/icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/frames/poster.jpg">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="Império Capital Construtora Ltda, início">
+    <img src="assets/simbolo.webp" alt="" class="marca-logo" width="41" height="48">
+    <span class="marca-texto">Império Capital <small>Construtora Ltda</small></span>
+  </a>
+  <nav class="menu" id="menu" aria-label="Seções">
+    <a href="#servicos">Serviços</a>
+    <a href="#gramas">Gramas</a>
+    <a href="#irrigacao">Irrigação</a>
+  </nav>
+  <a href="#visita" class="botao botao--topo">Pedir orçamento</a>
+  <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+
+  <section id="inicio" class="cine" style="--altura: 480svh" aria-label="Abertura">
+    <div class="cine-palco">
+      <img class="cine-poster" src="assets/frames/poster.jpg" alt="" fetchpriority="high">
+      <canvas class="cine-canvas" aria-hidden="true"></canvas>
+      <div class="cine-sombra cine-sombra--topo"></div>
+      <div class="cine-sombra cine-sombra--esquerda"></div>
+      <div class="cine-sombra cine-sombra--direita"></div>
+      <div class="cine-sombra cine-sombra--base"></div>
+      <div class="cine-progresso" aria-hidden="true"></div>
+
+      <!-- 0 a 2,6 s: terra preparada diante da casa -->
+      <div class="momento momento--primeiro ativo" data-de="0" data-ate="0.22" data-lado="esquerda">
+        <h1>Grama, jardim e irrigação numa só empresa</h1>
+        <p class="apoio">Plantamos, irrigamos e mantemos áreas verdes de casas, condomínios e empresas em Brasília e região.</p>
+        <div class="acoes">
+          <a href="#visita" class="botao">Pedir orçamento</a>
+          <a href="#servicos" class="botao botao--secundario">Ver serviços</a>
+        </div>
+      </div>
+      <!-- 3,2 a 5,8 s: o tubo dentro da vala. De 5,8 a 9,8 s não há texto: é a travessia. -->
+      <div class="momento momento--direita" data-de="0.27" data-ate="0.485" data-lado="direita">
+        <p class="destaque">A tubulação entra antes da grama</p>
+        <p class="apoio">Testamos a irrigação antes do plantio, para não abrir o gramado depois.</p>
+      </div>
+      <!-- 9,8 a 12 s: o jardim no mesmo terreno -->
+      <div class="momento" data-de="0.82" data-ate="1" data-lado="esquerda">
+        <p class="destaque">Na entrega, você aprende a regar</p>
+        <p class="apoio">Percorremos a área juntos e explicamos rega, corte e adubação.</p>
+        <div class="acoes"><a href="#visita" class="botao">Pedir orçamento</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" class="secao" data-secao="lista">
+    <div class="contem lista-grade">
+      <div class="lista-cabeca" data-revelar>
+        <h2>Serviços para o seu terreno</h2>
+        <p>Contrate um só ou combine. Preços a consultar: o valor vai por escrito, depois da visita.</p>
+      </div>
+      <ul class="itens" data-revelar>
+        <li class="item"><div><h3>Plantio de grama</h3><p>Limpeza, nivelamento, preparo do solo e tapetes assentados.</p></div><a class="link" href="#visita" data-servico="Plantio de grama" aria-label="Pedir orçamento de plantio de grama">Pedir orçamento</a></li>
+        <li class="item"><div><h3>Plantas e jardins</h3><p>Escolha das espécies, adubação, plantio e acabamento dos canteiros.</p></div><a class="link" href="#visita" data-servico="Plantas e jardins" aria-label="Pedir orçamento de plantas e jardins">Pedir orçamento</a></li>
+        <li class="item"><div><h3>Irrigação semiautomática</h3><p>Aspersores ou gotejo, com acionamento manual.</p></div><a class="link" href="#visita" data-servico="Irrigação semiautomática" aria-label="Pedir orçamento de irrigação semiautomática">Pedir orçamento</a></li>
+        <li class="item"><div><h3>Irrigação automática</h3><p>Setores com válvulas e um controlador que rega na hora programada.</p></div><a class="link" href="#visita" data-servico="Irrigação automática" aria-label="Pedir orçamento de irrigação automática">Pedir orçamento</a></li>
+        <li class="item"><div><h3>Manutenção</h3><p>Corte, poda, adubação e revisão da irrigação. Avulsa ou por contrato.</p></div><a class="link" href="#visita" data-servico="Manutenção" aria-label="Pedir orçamento de manutenção">Pedir orçamento</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="gramas" class="secao" data-secao="gramas">
+    <div class="contem">
+      <h2 data-revelar>Qual grama serve no seu terreno</h2>
+      <div class="gramas-grade" data-revelar>
+        <form class="gramas-escolha" aria-label="Condições do terreno">
+          <fieldset>
+            <legend>Luz no local</legend>
+            <div class="opcoes">
+              <label><input type="radio" name="luz" value="sol" checked><span>Sol pleno</span></label>
+              <label><input type="radio" name="luz" value="meia"><span>Meia-sombra</span></label>
+              <label><input type="radio" name="luz" value="sombra"><span>Sombra fechada</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Pisoteio</legend>
+            <div class="opcoes">
+              <label><input type="radio" name="pisoteio" value="medio" checked><span>Médio</span></label>
+              <label><input type="radio" name="pisoteio" value="alto"><span>Alto</span></label>
+            </div>
+          </fieldset>
+          <p class="gramas-resposta" role="status" aria-live="polite">Confira ao lado a luz e o pisoteio de cada grama.</p>
+          <a href="#visita" class="botao" data-levar-grama>Levar para o orçamento</a>
+        </form>
+        <ul class="itens gramas-lista">
+          <li class="grama" data-nome="Esmeralda" data-luz="sol" data-pisoteio="medio alto"><h3>Esmeralda</h3><p>Jardins residenciais, condomínios e taludes</p><p class="grama-dados">Sol pleno · pisoteio médio a alto</p></li>
+          <li class="grama" data-nome="São Carlos" data-luz="sol meia" data-pisoteio="medio"><h3>São Carlos</h3><p>Áreas úmidas ou parcialmente sombreadas</p><p class="grama-dados">Sol ou meia-sombra · pisoteio médio</p></li>
+          <li class="grama" data-nome="Santo Agostinho" data-luz="sol meia" data-pisoteio="medio"><h3>Santo Agostinho</h3><p>Jardins com árvores</p><p class="grama-dados">Sol ou meia-sombra · pisoteio médio</p></li>
+          <li class="grama" data-nome="Bermuda" data-luz="sol" data-pisoteio="alto"><h3>Bermuda</h3><p>Campos esportivos, com cortes frequentes</p><p class="grama-dados">Sol pleno · pisoteio alto</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <figure class="foto-cheia" data-secao="foto">
+    <img src="assets/img/aspersor.webp" alt="Aspersor regando a borda de um gramado recém-colocado sobre terra vermelha" loading="lazy">
+  </figure>
+
+  <section id="irrigacao" class="secao" data-secao="comparativo">
+    <div class="contem">
+      <h2 data-revelar>Rega manual ou automática</h2>
+      <div class="comparativo" data-revelar>
+        <table>
+          <caption>Diferenças entre os dois sistemas de irrigação</caption>
+          <thead><tr><td></td><th scope="col">Semiautomática</th><th scope="col">Automática</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Quem liga</th><td>Você, no registro ou botão</td><td>O controlador programado</td></tr>
+            <tr><th scope="row">Custo inicial</th><td>Menor</td><td>Maior</td></tr>
+            <tr><th scope="row">Viagens e feriados</th><td>Depende de alguém no local</td><td>Rega normalmente</td></tr>
+            <tr><th scope="row">Setores</th><td>Um por vez, à mão</td><td>Tempo próprio para cada um</td></tr>
+            <tr><th scope="row">Sensor de chuva</th><td>Não se aplica</td><td>Pode ser incluído</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="comparativo-nota" data-revelar>Dá para começar pela semiautomática e automatizar depois. Avise na visita e deixamos a tubulação dividida em setores.</p>
+    </div>
+  </section>
+
+  <section id="plantas" class="secao dupla" data-secao="dupla">
+    <div class="contem dupla-grade">
+      <figure class="dupla-foto" data-revelar>
+        <img src="assets/img/canteiro.webp" alt="Canteiro com palmeira, folhagens e bromélias ao lado da casa" loading="lazy">
+      </figure>
+      <div data-revelar>
+        <h2>Plantas escolhidas pelo local</h2>
+        <p>Luz, vento, espaço para crescer e o seu tempo para cuidar definem as espécies. Se houver crianças ou animais, avise na visita: plantas tóxicas ou com espinhos ficam fora do projeto.</p>
+        <dl class="fatos">
+          <dt>Sombra</dt><dd>Forrações, onde a grama não pega</dd>
+          <dt>Privacidade</dt><dd>Arbustos e cercas vivas</dd>
+          <dt>Varandas</dt><dd>Vasos, onde não há solo</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="etapas" class="secao" data-secao="passos">
+    <div class="contem">
+      <h2 data-revelar>Da visita ao jardim entregue</h2>
+      <ol class="passos passos--tubo" data-revelar>
+        <li><h3>Visitamos a área</h3><p>Medimos o terreno e avaliamos solo, luz, água e acesso.</p></li>
+        <li><h3>Enviamos a proposta</h3><p>Escopo, materiais, prazo e valor por escrito.</p></li>
+        <li><h3>Preparamos solo e rega</h3><p>Limpamos, nivelamos e testamos a tubulação.</p></li>
+        <li><h3>Plantamos e entregamos</h3><p>Árvores e arbustos primeiro, depois forrações e grama.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="visita" class="secao" data-secao="visita">
+    <div class="contem visita-grade">
+      <div class="visita-dados" data-revelar>
+        <h2>Peça o orçamento do seu jardim</h2>
+        <p>Conte o que o terreno precisa e o pedido abre pronto no seu WhatsApp.</p>
+        <dl class="fatos">
+          <dt>Atendimento</dt><dd>Brasília e região</dd>
+          <dt>Preços</dt><dd>A consultar</dd>
+          <dt>WhatsApp</dt><dd><a class="link" data-whats href="#visita">(61) 98271-2097</a></dd>
+          <dt>Instagram</dt><dd><a class="link" href="https://www.instagram.com/imperiocapitalpaisagismo/" target="_blank" rel="noopener">@imperiocapitalpaisagismo</a></dd>
+        </dl>
+        <div class="acoes">
+          <a class="botao botao--secundario" data-whats data-whats-visita href="#visita">Agendar visita</a>
+        </div>
+      </div>
+      <form class="form" novalidate data-revelar>
+        <h3>Pedido de orçamento</h3>
+        <div class="campo">
+          <label for="f-nome">Nome</label>
+          <input id="f-nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-local">Bairro ou cidade</label>
+          <input id="f-local" name="local" autocomplete="address-level2">
+        </div>
+        <div class="campo campo--inteiro">
+          <label for="f-servico">Serviço</label>
+          <select id="f-servico" name="servico">
+            <option>Ainda não sei</option>
+            <option>Plantio de grama</option>
+            <option>Plantas e jardins</option>
+            <option>Irrigação semiautomática</option>
+            <option>Irrigação automática</option>
+            <option>Manutenção</option>
+            <option>Mais de um serviço</option>
+          </select>
+        </div>
+        <div class="campo campo--inteiro grama-levada" hidden>
+          <p><span data-grama-texto></span> <button type="button" class="grama-tirar">Remover</button></p>
+          <input type="hidden" name="terreno" disabled>
+        </div>
+        <div class="campo campo--inteiro">
+          <label for="f-msg">Como é o terreno</label>
+          <textarea id="f-msg" name="mensagem" rows="4"></textarea>
+        </div>
+        <button type="submit" class="botao campo--inteiro">Pedir orçamento pelo WhatsApp</button>
+        <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="contem rodape-linha">
+    <img class="rodape-logo" src="assets/logo.webp" alt="Império Capital Construtora Ltda" loading="lazy" width="980" height="938">
+    <div class="rodape-grade">
+      <div>
+        <p class="rodape-titulo">Atendimento</p>
+        <p>Brasília e região</p>
+      </div>
+      <div>
+        <p class="rodape-titulo">Contato</p>
+        <p><a data-whats href="#visita">WhatsApp (61) 98271-2097</a></p>
+        <p><a href="https://www.instagram.com/imperiocapitalpaisagismo/" target="_blank" rel="noopener">Instagram</a></p>
+      </div>
+      <div>
+        <p class="rodape-titulo">Império Capital Construtora Ltda</p>
+        <p>© <span data-ano>2026</span></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a class="whats" data-whats target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" href="#visita">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="seletores.js"></script>
+<script src="escolhas.js"></script>
+</body>
+</html>
