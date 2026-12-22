@@ -71,5 +71,26 @@
   });
   caixa.querySelector(".grama-tirar").addEventListener("click", () => { levar(""); form.elements.mensagem.focus(); });
   form.addEventListener("reset", () => levar(""));
+
+  /* Itens marcados no catálogo (guardados neste aparelho) */
+  const CHAVE = "imperio-escolhidos";
+  const caixaCat = form.querySelector(".catalogo-levado");
+  const campoCat = form.elements.catalogo;
+  const lerCatalogo = () => {
+    let nomes = [];
+    try { nomes = (JSON.parse(localStorage.getItem(CHAVE)) || []).map((i) => i.nome).filter((n) => typeof n === "string"); } catch { /* sem acesso ou vazio */ }
+    const texto = nomes.length ? `Itens do catálogo: ${nomes.join(", ")}` : "";
+    caixaCat.hidden = !texto;
+    campoCat.disabled = !texto;
+    campoCat.value = texto;
+    caixaCat.querySelector("[data-catalogo-texto]").textContent = texto;
+  };
+  form.querySelector("[data-catalogo-tirar]").addEventListener("click", () => {
+    try { localStorage.removeItem(CHAVE); } catch { /* sem acesso */ }
+    lerCatalogo();
+    form.elements.mensagem.focus();
+  });
+  addEventListener("pageshow", lerCatalogo);
+  lerCatalogo();
   atualizarWhats();
 })();

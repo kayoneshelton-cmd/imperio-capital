@@ -8,13 +8,13 @@
   <meta name="description" content="Plantio de grama, jardins, irrigação e manutenção para casas, condomínios e empresas em Brasília e região. Peça seu orçamento pelo WhatsApp.">
   <meta property="og:title" content="Império Capital Construtora Ltda">
   <meta property="og:description" content="Plantio de grama, jardins, irrigação e manutenção em Brasília e região.">
-  <meta property="og:image" content="https://kayoneshelton-cmd.github.io/imperio-capital/assets/frames/poster.jpg">
+  <meta property="og:image" content="https://kayoneshelton-cmd.github.io/imperio-capital/assets/filme-2/poster.jpg">
   <meta name="theme-color" content="#06190f">
   <link rel="icon" type="image/png" href="assets/icone.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/frames/poster.jpg">
+  <link rel="preload" as="image" href="assets/filme-2/poster.jpg">
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
@@ -26,18 +26,18 @@
   </a>
   <nav class="menu" id="menu" aria-label="Seções">
     <a href="#servicos">Serviços</a>
-    <a href="#gramas">Gramas</a>
+    <a href="catalogo/index.html">Catálogo</a>
     <a href="#irrigacao">Irrigação</a>
   </nav>
-  <a href="#visita" class="botao botao--topo">Pedir orçamento</a>
+  <a href="#visita" class="botao botao--topo">Solicitar orçamento</a>
   <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
 
 <main>
 
-  <section id="inicio" class="cine" style="--altura: 480svh" aria-label="Abertura">
+  <section id="inicio" class="cine" style="--altura: 560svh" aria-label="Abertura">
     <div class="cine-palco">
-      <img class="cine-poster" src="assets/frames/poster.jpg" alt="" fetchpriority="high">
+      <img class="cine-poster" src="assets/filme-2/poster.jpg" alt="" fetchpriority="high">
       <canvas class="cine-canvas" aria-hidden="true"></canvas>
       <div class="cine-sombra cine-sombra--topo"></div>
       <div class="cine-sombra cine-sombra--esquerda"></div>
@@ -45,25 +45,25 @@
       <div class="cine-sombra cine-sombra--base"></div>
       <div class="cine-progresso" aria-hidden="true"></div>
 
-      <!-- 0 a 2,6 s: terra preparada diante da casa -->
-      <div class="momento momento--primeiro ativo" data-de="0" data-ate="0.22" data-lado="esquerda">
-        <h1>Grama, jardim e irrigação numa só empresa</h1>
-        <p class="apoio">Plantamos, irrigamos e mantemos áreas verdes de casas, condomínios e empresas em Brasília e região.</p>
+      <!-- 0 a 3,7 s: a grama cresce no jardim -->
+      <div class="momento momento--primeiro ativo" data-de="0" data-ate="0.3" data-lado="esquerda">
+        <h1>Paisagismo e irrigação em Brasília e região</h1>
+        <p class="apoio">Executamos gramados, jardins e sistemas de irrigação para residências, condomínios e empresas.</p>
         <div class="acoes">
-          <a href="#visita" class="botao">Pedir orçamento</a>
-          <a href="#servicos" class="botao botao--secundario">Ver serviços</a>
+          <a href="#visita" class="botao">Solicitar orçamento</a>
+          <a href="#servicos" class="botao botao--secundario">Conhecer os serviços</a>
         </div>
       </div>
-      <!-- 3,2 a 5,8 s: o tubo dentro da vala. De 5,8 a 9,8 s não há texto: é a travessia. -->
-      <div class="momento momento--direita" data-de="0.27" data-ate="0.485" data-lado="direita">
-        <p class="destaque">A tubulação entra antes da grama</p>
-        <p class="apoio">Testamos a irrigação antes do plantio, para não abrir o gramado depois.</p>
+      <!-- 4,5 a 6,2 s: o tubo sob as raízes. De 6,2 a 10 s não há texto: é a travessia. -->
+      <div class="momento momento--direita" data-de="0.35" data-ate="0.525" data-lado="direita">
+        <p class="destaque">Irrigação testada antes do plantio</p>
+        <p class="apoio">A tubulação é instalada e verificada primeiro, o que evita abrir o gramado depois.</p>
       </div>
-      <!-- 9,8 a 12 s: o jardim no mesmo terreno -->
+      <!-- 10 a 12,2 s: o jardim pronto -->
       <div class="momento" data-de="0.82" data-ate="1" data-lado="esquerda">
-        <p class="destaque">Na entrega, você aprende a regar</p>
-        <p class="apoio">Percorremos a área juntos e explicamos rega, corte e adubação.</p>
-        <div class="acoes"><a href="#visita" class="botao">Pedir orçamento</a></div>
+        <p class="destaque">Entrega com orientação técnica</p>
+        <p class="apoio">Ao concluir, apresentamos os cuidados de rega, corte e adubação da área.</p>
+        <div class="acoes"><a href="#visita" class="botao">Solicitar orçamento</a></div>
       </div>
     </div>
   </section>
@@ -71,22 +71,22 @@
   <section id="servicos" class="secao" data-secao="lista">
     <div class="contem lista-grade">
       <div class="lista-cabeca" data-revelar>
-        <h2>Serviços para o seu terreno</h2>
-        <p>Contrate um só ou combine. Preços a consultar: o valor vai por escrito, depois da visita.</p>
+        <h2>Serviços de paisagismo e irrigação</h2>
+        <p>Contratação individual ou combinada. Preços a consultar: a proposta é enviada por escrito após a visita técnica.</p>
       </div>
       <ul class="itens" data-revelar>
-        <li class="item"><div><h3>Plantio de grama</h3><p>Limpeza, nivelamento, preparo do solo e tapetes assentados.</p></div><a class="link" href="#visita" data-servico="Plantio de grama" aria-label="Pedir orçamento de plantio de grama">Pedir orçamento</a></li>
-        <li class="item"><div><h3>Plantas e jardins</h3><p>Escolha das espécies, adubação, plantio e acabamento dos canteiros.</p></div><a class="link" href="#visita" data-servico="Plantas e jardins" aria-label="Pedir orçamento de plantas e jardins">Pedir orçamento</a></li>
-        <li class="item"><div><h3>Irrigação semiautomática</h3><p>Aspersores ou gotejo, com acionamento manual.</p></div><a class="link" href="#visita" data-servico="Irrigação semiautomática" aria-label="Pedir orçamento de irrigação semiautomática">Pedir orçamento</a></li>
-        <li class="item"><div><h3>Irrigação automática</h3><p>Setores com válvulas e um controlador que rega na hora programada.</p></div><a class="link" href="#visita" data-servico="Irrigação automática" aria-label="Pedir orçamento de irrigação automática">Pedir orçamento</a></li>
-        <li class="item"><div><h3>Manutenção</h3><p>Corte, poda, adubação e revisão da irrigação. Avulsa ou por contrato.</p></div><a class="link" href="#visita" data-servico="Manutenção" aria-label="Pedir orçamento de manutenção">Pedir orçamento</a></li>
+        <li class="item"><div><h3>Plantio de grama</h3><p>Limpeza, nivelamento, preparo do solo e assentamento dos tapetes.</p></div><a class="link" href="#visita" data-servico="Plantio de grama" aria-label="Solicitar orçamento de plantio de grama">Solicitar orçamento</a></li>
+        <li class="item"><div><h3>Plantas e jardins</h3><p>Seleção das espécies, adubação, plantio e acabamento dos canteiros.</p></div><a class="link" href="#visita" data-servico="Plantas e jardins" aria-label="Solicitar orçamento de plantas e jardins">Solicitar orçamento</a></li>
+        <li class="item"><div><h3>Irrigação semiautomática</h3><p>Aspersores ou gotejamento, com acionamento manual.</p></div><a class="link" href="#visita" data-servico="Irrigação semiautomática" aria-label="Solicitar orçamento de irrigação semiautomática">Solicitar orçamento</a></li>
+        <li class="item"><div><h3>Irrigação automática</h3><p>Setores com válvulas e controlador, com rega no horário programado.</p></div><a class="link" href="#visita" data-servico="Irrigação automática" aria-label="Solicitar orçamento de irrigação automática">Solicitar orçamento</a></li>
+        <li class="item"><div><h3>Manutenção</h3><p>Corte, poda, adubação e revisão da irrigação, avulsa ou por contrato.</p></div><a class="link" href="#visita" data-servico="Manutenção" aria-label="Solicitar orçamento de manutenção">Solicitar orçamento</a></li>
       </ul>
     </div>
   </section>
 
   <section id="gramas" class="secao" data-secao="gramas">
     <div class="contem">
-      <h2 data-revelar>Qual grama serve no seu terreno</h2>
+      <h2 data-revelar>Grama indicada para cada área</h2>
       <div class="gramas-grade" data-revelar>
         <form class="gramas-escolha" aria-label="Condições do terreno">
           <fieldset>
@@ -105,7 +105,7 @@
             </div>
           </fieldset>
           <p class="gramas-resposta" role="status" aria-live="polite">Confira ao lado a luz e o pisoteio de cada grama.</p>
-          <a href="#visita" class="botao" data-levar-grama>Levar para o orçamento</a>
+          <a href="#visita" class="botao" data-levar-grama>Incluir no orçamento</a>
         </form>
         <ul class="itens gramas-lista">
           <li class="grama" data-nome="Esmeralda" data-luz="sol" data-pisoteio="medio alto"><h3>Esmeralda</h3><p>Jardins residenciais, condomínios e taludes</p><p class="grama-dados">Sol pleno · pisoteio médio a alto</p></li>
@@ -123,21 +123,21 @@
 
   <section id="irrigacao" class="secao" data-secao="comparativo">
     <div class="contem">
-      <h2 data-revelar>Rega manual ou automática</h2>
+      <h2 data-revelar>Irrigação semiautomática ou automática</h2>
       <div class="comparativo" data-revelar>
         <table>
           <caption>Diferenças entre os dois sistemas de irrigação</caption>
           <thead><tr><td></td><th scope="col">Semiautomática</th><th scope="col">Automática</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Quem liga</th><td>Você, no registro ou botão</td><td>O controlador programado</td></tr>
+            <tr><th scope="row">Acionamento</th><td>Manual, no registro ou botão</td><td>Pelo controlador programado</td></tr>
             <tr><th scope="row">Custo inicial</th><td>Menor</td><td>Maior</td></tr>
-            <tr><th scope="row">Viagens e feriados</th><td>Depende de alguém no local</td><td>Rega normalmente</td></tr>
-            <tr><th scope="row">Setores</th><td>Um por vez, à mão</td><td>Tempo próprio para cada um</td></tr>
+            <tr><th scope="row">Viagens e feriados</th><td>Exige alguém no local</td><td>Rega mantida</td></tr>
+            <tr><th scope="row">Setores</th><td>Um por vez, manualmente</td><td>Tempo próprio para cada um</td></tr>
             <tr><th scope="row">Sensor de chuva</th><td>Não se aplica</td><td>Pode ser incluído</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="comparativo-nota" data-revelar>Dá para começar pela semiautomática e automatizar depois. Avise na visita e deixamos a tubulação dividida em setores.</p>
+      <p class="comparativo-nota" data-revelar>É possível iniciar com o sistema semiautomático e automatizar depois. Informe na visita, e a tubulação já será dividida em setores.</p>
     </div>
   </section>
 
@@ -147,25 +147,48 @@
         <img src="assets/img/canteiro.webp" alt="Canteiro com palmeira, folhagens e bromélias ao lado da casa" loading="lazy">
       </figure>
       <div data-revelar>
-        <h2>Plantas escolhidas pelo local</h2>
-        <p>Luz, vento, espaço para crescer e o seu tempo para cuidar definem as espécies. Se houver crianças ou animais, avise na visita: plantas tóxicas ou com espinhos ficam fora do projeto.</p>
+        <h2>Espécies definidas pelo local</h2>
+        <p>A seleção considera luz, vento, espaço de crescimento e a manutenção prevista. Se houver crianças ou animais, informe na visita: plantas tóxicas ou com espinhos ficam fora do projeto.</p>
         <dl class="fatos">
-          <dt>Sombra</dt><dd>Forrações, onde a grama não pega</dd>
+          <dt>Sombra</dt><dd>Forrações, onde a grama não se desenvolve</dd>
           <dt>Privacidade</dt><dd>Arbustos e cercas vivas</dd>
-          <dt>Varandas</dt><dd>Vasos, onde não há solo</dd>
+          <dt>Varandas</dt><dd>Vasos, onde não há solo disponível</dd>
         </dl>
       </div>
     </div>
   </section>
 
+  <section id="catalogo" class="secao" data-secao="catalogo">
+    <div class="contem lista-grade">
+      <div class="lista-cabeca" data-revelar>
+        <h2>Catálogo de gramas e plantas</h2>
+        <p>Marque as espécies e os acabamentos que interessam. A seleção segue junto com o pedido de orçamento.</p>
+        <a href="catalogo/index.html" class="botao">Ver catálogo completo</a>
+      </div>
+      <ul class="categorias" data-revelar>
+        <li><a href="catalogo/index.html#gramas"><img src="catalogo/img/esmeralda.webp" alt="" width="72" height="72" loading="lazy"><span>Gramas</span></a></li>
+        <li><a href="catalogo/index.html#forracoes"><img src="catalogo/img/grama-amendoim.webp" alt="" width="72" height="72" loading="lazy"><span>Forrações</span></a></li>
+        <li><a href="catalogo/index.html#folhagens"><img src="catalogo/img/costela-de-adao.webp" alt="" width="72" height="72" loading="lazy"><span>Folhagens</span></a></li>
+        <li><a href="catalogo/index.html#flores"><img src="catalogo/img/hibisco.webp" alt="" width="72" height="72" loading="lazy"><span>Flores e arbustos</span></a></li>
+        <li><a href="catalogo/index.html#cercas"><img src="catalogo/img/buxinho.webp" alt="" width="72" height="72" loading="lazy"><span>Cercas vivas</span></a></li>
+        <li><a href="catalogo/index.html#palmeiras"><img src="catalogo/img/areca.webp" alt="" width="72" height="72" loading="lazy"><span>Palmeiras</span></a></li>
+        <li><a href="catalogo/index.html#arvores"><img src="catalogo/img/ipe-amarelo.webp" alt="" width="72" height="72" loading="lazy"><span>Árvores</span></a></li>
+        <li><a href="catalogo/index.html#trepadeiras"><img src="catalogo/img/primavera.webp" alt="" width="72" height="72" loading="lazy"><span>Trepadeiras</span></a></li>
+        <li><a href="catalogo/index.html#suculentas"><img src="catalogo/img/echeveria.webp" alt="" width="72" height="72" loading="lazy"><span>Suculentas e cactos</span></a></li>
+        <li><a href="catalogo/index.html#frutiferas"><img src="catalogo/img/jabuticabeira.webp" alt="" width="72" height="72" loading="lazy"><span>Frutíferas</span></a></li>
+        <li><a href="catalogo/index.html#acabamentos"><img src="catalogo/img/seixo.webp" alt="" width="72" height="72" loading="lazy"><span>Pedras e acabamentos</span></a></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="etapas" class="secao" data-secao="passos">
     <div class="contem">
-      <h2 data-revelar>Da visita ao jardim entregue</h2>
+      <h2 data-revelar>Etapas da visita à entrega</h2>
       <ol class="passos passos--tubo" data-revelar>
-        <li><h3>Visitamos a área</h3><p>Medimos o terreno e avaliamos solo, luz, água e acesso.</p></li>
-        <li><h3>Enviamos a proposta</h3><p>Escopo, materiais, prazo e valor por escrito.</p></li>
-        <li><h3>Preparamos solo e rega</h3><p>Limpamos, nivelamos e testamos a tubulação.</p></li>
-        <li><h3>Plantamos e entregamos</h3><p>Árvores e arbustos primeiro, depois forrações e grama.</p></li>
+        <li><h3>Visita técnica</h3><p>Medição do terreno e avaliação de solo, luz, água e acesso.</p></li>
+        <li><h3>Proposta</h3><p>Escopo, materiais, prazo e valor por escrito.</p></li>
+        <li><h3>Solo e irrigação</h3><p>Limpeza, nivelamento e teste da tubulação.</p></li>
+        <li><h3>Plantio e entrega</h3><p>Árvores e arbustos primeiro, depois forrações e grama.</p></li>
       </ol>
     </div>
   </section>
@@ -173,8 +196,8 @@
   <section id="visita" class="secao" data-secao="visita">
     <div class="contem visita-grade">
       <div class="visita-dados" data-revelar>
-        <h2>Peça o orçamento do seu jardim</h2>
-        <p>Conte o que o terreno precisa e o pedido abre pronto no seu WhatsApp.</p>
+        <h2>Solicite o orçamento do seu projeto</h2>
+        <p>Preencha os dados da área, e a solicitação será aberta no seu WhatsApp, pronta para envio.</p>
         <dl class="fatos">
           <dt>Atendimento</dt><dd>Brasília e região</dd>
           <dt>Preços</dt><dd>A consultar</dd>
@@ -186,7 +209,7 @@
         </div>
       </div>
       <form class="form" novalidate data-revelar>
-        <h3>Pedido de orçamento</h3>
+        <h3>Solicitação de orçamento</h3>
         <div class="campo">
           <label for="f-nome">Nome</label>
           <input id="f-nome" name="nome" autocomplete="name" required>
@@ -198,7 +221,7 @@
         <div class="campo campo--inteiro">
           <label for="f-servico">Serviço</label>
           <select id="f-servico" name="servico">
-            <option>Ainda não sei</option>
+            <option>A definir na visita</option>
             <option>Plantio de grama</option>
             <option>Plantas e jardins</option>
             <option>Irrigação semiautomática</option>
@@ -211,11 +234,15 @@
           <p><span data-grama-texto></span> <button type="button" class="grama-tirar">Remover</button></p>
           <input type="hidden" name="terreno" disabled>
         </div>
+        <div class="campo campo--inteiro catalogo-levado" hidden>
+          <p><span data-catalogo-texto></span> <a class="grama-tirar" href="catalogo/index.html">Alterar</a> <button type="button" class="grama-tirar" data-catalogo-tirar>Remover</button></p>
+          <input type="hidden" name="catalogo" disabled>
+        </div>
         <div class="campo campo--inteiro">
-          <label for="f-msg">Como é o terreno</label>
+          <label for="f-msg">Descrição da área</label>
           <textarea id="f-msg" name="mensagem" rows="4"></textarea>
         </div>
-        <button type="submit" class="botao campo--inteiro">Pedir orçamento pelo WhatsApp</button>
+        <button type="submit" class="botao campo--inteiro">Solicitar orçamento pelo WhatsApp</button>
         <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
       </form>
     </div>

@@ -3,9 +3,9 @@ window.SITE = {
 
   whatsapp: {
     numero: "5561982712097", // só dígitos, com 55 e DDD
-    mensagem: "Olá, vim pelo site e quero um orçamento para o meu terreno.",
-    mensagemPedido: "Olá, vim pelo site e quero um orçamento.",
-    mensagemVisita: "Olá, vim pelo site e quero agendar uma visita ao meu terreno.",
+    mensagem: "Olá, vim pelo site e gostaria de solicitar um orçamento.",
+    mensagemPedido: "Olá, vim pelo site e gostaria de solicitar um orçamento.",
+    mensagemVisita: "Olá, vim pelo site e gostaria de agendar uma visita técnica.",
   },
 
   // O formulário abre o WhatsApp. O e-mail fica só como registro e não aparece na página.
@@ -13,7 +13,7 @@ window.SITE = {
 
   frames: {
     total: 160, // valor impresso pelo fatiar_frames.sh
-    desktop: "assets/frames/desktop/f_{n}.webp",
-    mobile: "assets/frames/mobile/f_{n}.webp",
+    desktop: "assets/filme-2/desktop/f_{n}.webp",
+    mobile: "assets/filme-2/mobile/f_{n}.webp",
   },
 };

@@ -200,7 +200,7 @@
         if (!ok && valido) c.focus();
         if (!ok) valido = false;
       });
-      if (!valido) return avisar("Escreva seu nome para montar o pedido", "falha");
+      if (!valido) return avisar("Informe seu nome para gerar a solicitação", "falha");
 
       const d = Object.fromEntries([...new FormData(formEl)].map(([k, v]) => [k, v.trim()]));
       const linhas = [
@@ -209,13 +209,14 @@
         `Serviço: ${d.servico}`,
         d.local && `Local: ${d.local}`,
         d.terreno,
+        d.catalogo,
         d.mensagem && `Detalhes: ${d.mensagem}`,
       ].filter(Boolean);
       const num = String(S.whatsapp.numero).replace(/\D/g, "");
       const url = `https://wa.me/${num}?text=${encodeURIComponent(linhas.join("\n"))}`;
 
       // Os campos continuam preenchidos: se o WhatsApp não abrir, nada se perde
-      avisar("Pedido pronto. Toque em Enviar no WhatsApp para concluir. ", "ok");
+      avisar("Solicitação pronta. Toque em Enviar no WhatsApp para concluir. ", "ok");
       const link = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", className: "link", textContent: "Abrir de novo" });
       status.append(link);
       const aba = window.open(url, "_blank");
