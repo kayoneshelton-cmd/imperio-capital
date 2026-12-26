@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#06190f">
+  <title>Projetos 3D da equipe</title>
+  <link rel="icon" type="image/png" href="../assets/icone.png">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 24px; background: #06190f; color: #f3ecdf; font: 400 17px/1.5 "Segoe UI", system-ui, sans-serif; }
+    form { width: min(100%, 360px); }
+    img { display: block; width: 72px; height: auto; margin-bottom: 24px; }
+    h1 { font: 400 32px/1.15 Georgia, serif; margin: 0 0 24px; }
+    label { display: block; margin-bottom: 8px; color: #c3c4b0; }
+    input[type=password] { width: 100%; font: inherit; padding: 12px 16px; min-height: 50px; color: #f3ecdf; background: #0d2417; border: 1px solid rgb(243 236 223 / .3); border-radius: 10px; }
+    button { width: 100%; margin-top: 16px; min-height: 50px; font: 500 17px/1 "Segoe UI", system-ui, sans-serif; color: #0b1a05; background: #a5cb1f; border: 0; border-radius: 10px; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: wait; }
+    :focus-visible { outline: 2px solid #f3ecdf; outline-offset: 2px; }
+    p { min-height: 1.5em; margin: 16px 0 0; color: #e8a08c; }
+    .fora { position: absolute; left: -9999px; }
+  </style>
+</head>
+<body>
+<form hidden>
+  <img src="../assets/simbolo.webp" alt="Império Capital Construtora Ltda">
+  <h1>Projetos 3D da equipe</h1>
+  <input class="fora" type="text" name="username" value="atendimento" autocomplete="username" tabindex="-1" aria-hidden="true" readonly>
+  <label for="senha">Senha</label>
+  <input id="senha" type="password" autocomplete="current-password" required>
+  <button type="submit">Abrir projetos</button>
+  <p role="alert"></p>
+</form>
+<script>
+(() => {
+  const form = document.querySelector("form"), aviso = form.querySelector("p"), botao = form.querySelector("button"), campo = document.getElementById("senha");
+  const guardados = async () => (await caches.keys()).filter((n) => n.startsWith("projetos-"));
+  const atual = async () => (await (await fetch("versao.json", { cache: "no-store" })).json());
+  const livre = (texto) => { aviso.textContent = texto; botao.disabled = false; botao.textContent = "Abrir projetos"; };
+
+  (async () => {
+    if (!window.isSecureContext || !navigator.serviceWorker || !window.caches) { form.hidden = false; botao.disabled = true; aviso.textContent = "Abra pelo endereço https, em uma janela normal do navegador (não anônima)."; return; }
+    if (new URLSearchParams(location.search).has("sair")) {
+      for (const n of await guardados()) await caches.delete(n);
+      history.replaceState(null, "", location.pathname);
+    }
+    const nomes = await guardados();
+    const v = await atual().catch(() => null);
+    if (nomes.length && (!v || nomes.includes(`projetos-${v.versao}`)) && await navigator.serviceWorker.getRegistration()) { location.replace("app/"); return; }
+    form.hidden = false; campo.focus();
+    if (nomes.length) aviso.textContent = "A ferramenta foi atualizada. Digite a senha de novo; seus projetos continuam salvos.";
+  })();
+
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    aviso.textContent = ""; botao.disabled = true; botao.textContent = "Abrindo";
+    let v, pacote, claro;
+    try {
+      v = await atual();
+      const r = await fetch(`pacote.bin?v=${v.versao}`);
+      if (!r.ok) throw new Error(r.status);
+      pacote = new Uint8Array(await r.arrayBuffer());
+    } catch { livre("Sem conexão. Tente de novo."); return; }
+    try {
+      const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(campo.value.trim().toLowerCase()), "PBKDF2", false, ["deriveKey"]);
+      const chave = await crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: pacote.slice(0, 16), iterations: v.voltas }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+      claro = await crypto.subtle.decrypt({ name: "AES-GCM", iv: pacote.slice(16, 28) }, chave, pacote.subarray(28));
+    } catch { livre("Senha incorreta"); campo.select(); return; }
+    try {
+      const tam = new DataView(claro).getUint32(0, true);
+      const lista = JSON.parse(new TextDecoder().decode(new Uint8Array(claro, 4, tam)));
+      const nome = `projetos-${v.versao}`;
+      await caches.delete(nome);
+      let pos = 4 + tam;
+      const itens = lista.map(([caminho, tipo, n]) => { const parte = new Uint8Array(claro, pos, n); pos += n; return [new URL(`app/${caminho}`, location.href).href, new Response(parte, { headers: { "Content-Type": tipo } })]; });
+      const cofre = await caches.open(nome);
+      try { for (const [url, resposta] of itens) await cofre.put(url, resposta); } catch (e) { await caches.delete(nome); throw e; }
+      for (const n of await guardados()) if (n !== nome) await caches.delete(n);
+      await navigator.serviceWorker.register("sw.js", { updateViaCache: "none" });
+      await navigator.serviceWorker.ready;
+      navigator.storage?.persist?.();
+      location.replace("app/");
+    } catch { livre("Não consegui guardar a ferramenta neste aparelho. Libere espaço e tente de novo."); }
+  });
+})();
+</script>
+</body>
+</html>
